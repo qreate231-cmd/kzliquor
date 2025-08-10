@@ -72,15 +72,7 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Store Hours */}
-        <div className="mt-3 pt-3 border-t border-gray-700">
-          <div className="text-center">
-            <p className="text-sm text-gray-300">
-              <span className="font-semibold text-luxury-gold">Store Hours:</span> 
-              Mon-Thu: 11:00 AM - 1:00 AM • Fri-Sat: 10:00 AM - 3:00 AM • Sun: 12:00 PM - 3:00 AM
-            </p>
-          </div>
-        </div>
+        
       </div>
     </header>
   );
