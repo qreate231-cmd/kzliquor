@@ -15,6 +15,7 @@ export const menuItems = pgTable("menu_items", {
   category: text("category").notNull(),
   price: text("price").notNull(),
   description: text("description"),
+  imageUrl: text("image_url"),
 });
 
 export const insertUserSchema = createInsertSchema(users).pick({

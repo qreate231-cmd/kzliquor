@@ -92,7 +92,17 @@ export default function MenuSection() {
                 : "md:grid-cols-2 lg:grid-cols-3"
             }`}>
               {categoryItems.map((item) => (
-                <Card key={item.id} className="bg-gray-50 shadow-md hover:shadow-lg transition-shadow">
+                <Card key={item.id} className="bg-gray-50 shadow-md hover:shadow-lg transition-shadow overflow-hidden">
+                  <div className="aspect-square relative bg-white">
+                    {item.imageUrl && (
+                      <img 
+                        src={item.imageUrl} 
+                        alt={item.name}
+                        className="w-full h-full object-cover"
+                        loading="lazy"
+                      />
+                    )}
+                  </div>
                   <CardContent className="p-6">
                     <h4 className="font-semibold text-lg mb-2">{item.name}</h4>
                     <p className="text-luxury-gold font-bold text-xl mb-4">{item.price}</p>
