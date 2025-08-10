@@ -147,8 +147,8 @@ export default function Home() {
           </div>
           
           <div className="border-t border-gray-600 pt-6">
-            <p className="text-gray-400">&copy; 2024 KZ Liquor Store. All rights reserved.</p>
-            <p className="text-gray-400 text-sm mt-2">12th Street Sinkor, Russell Avenue, Monrovia, Liberia</p>
+            <p className="text-gray-400">&copy; 2025 Qreate Playhaven Group of Companies. All rights reserved.</p>
+            <p className="text-gray-400 text-sm mt-2">1th Street Sinkor, Monrovia, Liberia</p>
           </div>
         </div>
       </footer>

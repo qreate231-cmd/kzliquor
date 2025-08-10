@@ -1,8 +1,14 @@
 # Overview
 
-This is a mobile-first e-commerce website for KZ Liquor Store, a premium liquor retailer located in Monrovia, Liberia. The application is built as a full-stack solution with a React frontend and Express.js backend, designed to showcase the store's premium liquor inventory and facilitate customer orders through WhatsApp integration.
+This is a mobile-first e-commerce website for KZ Liquor Store, a premium liquor retailer located at 1th Street Sinkor, Monrovia, Liberia. The application is built as a full-stack solution with a React frontend and Express.js backend, designed to showcase the store's premium liquor inventory and facilitate customer orders through WhatsApp integration.
 
-The website features a sleek, professional design with black, white, and gold color scheme, emphasizing premium branding. Key functionality includes a dynamic menu system, direct WhatsApp ordering, social media integration, and responsive design optimized for mobile devices.
+The website features a sleek, professional design with black, white, and gold color scheme, emphasizing premium branding. Key functionality includes a dynamic menu system, direct WhatsApp ordering, social media integration, and responsive design optimized for mobile devices. The site prominently displays the official KZ Liquor Imports logo image.
+
+## Recent Changes (January 2025)
+- Updated store hours: Monday-Thursday 11:00 AM - 1:00 AM, Friday-Saturday 10:00 AM - 3:00 AM, Sunday 12:00 PM - 3:00 AM
+- Integrated official KZ Liquor Imports logo image throughout the site
+- Updated copyright footer to "© 2025 Qreate Playhaven Group of Companies. All rights reserved."
+- Corrected store address to "1th Street Sinkor, Monrovia, Liberia"
 
 # User Preferences
 

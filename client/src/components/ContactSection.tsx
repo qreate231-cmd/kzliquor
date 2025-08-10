@@ -21,7 +21,7 @@ export default function ContactSection() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold mb-4">Visit Our Store</h2>
-          <p className="text-xl text-gray-300">12th Street Sinkor, Russell Avenue, Monrovia, Liberia</p>
+          <p className="text-xl text-gray-300">1th Street Sinkor, Monrovia, Liberia</p>
         </div>
         
         <div className="grid md:grid-cols-2 gap-12">
@@ -34,9 +34,9 @@ export default function ContactSection() {
                 Store Hours
               </h3>
               <div className="space-y-2 text-gray-300">
-                <p>Monday - Thursday: 10:00 AM - 10:00 PM</p>
-                <p>Friday - Saturday: 10:00 AM - 11:00 PM</p>
-                <p>Sunday: 12:00 PM - 9:00 PM</p>
+                <p>Monday - Thursday: 11:00 AM - 1:00 AM</p>
+                <p>Friday - Saturday: 10:00 AM - 3:00 AM</p>
+                <p>Sunday: 12:00 PM - 3:00 AM</p>
               </div>
             </div>
             
