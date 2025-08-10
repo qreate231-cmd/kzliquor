@@ -23,16 +23,16 @@ export class MemStorage implements IStorage {
   private initializeMenuItems() {
     const items: Omit<InsertMenuItem, 'description'>[] = [
       // Tequila
-      { name: "1800 1L", category: "tequila", price: "$65.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Casamigos 1.75L", category: "tequila", price: "$200.00", imageUrl: "https://images.unsplash.com/photo-1615332579937-23bbaa81c3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Jos Cuervo", category: "tequila", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Olmeca", category: "tequila", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1615332579937-23bbaa81c3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "1800 1L", category: "tequila", price: "$65.00", imageUrl: "https://images.unsplash.com/photo-1615332579937-23bbaa81c3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Casamigos 1.75L", category: "tequila", price: "$200.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Jos Cuervo", category: "tequila", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1615332579937-23bbaa81c3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Olmeca", category: "tequila", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Patron", category: "tequila", price: "$105.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Patron 1.75L", category: "tequila", price: "$200.00", imageUrl: "https://images.unsplash.com/photo-1615332579937-23bbaa81c3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Patron 1.75L", category: "tequila", price: "$200.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       
       // Vodka
       { name: "Absolute Vodka", category: "vodka", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Breezer", category: "vodka", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Breezer", category: "vodka", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Ciroc", category: "vodka", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Grey Goose", category: "vodka", price: "$80.00", imageUrl: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Hams", category: "vodka", price: "$25.00", imageUrl: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
