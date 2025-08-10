@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import KZLogo from "@/components/KZLogo";
+import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import MenuSection from "@/components/MenuSection";
 import ContactSection from "@/components/ContactSection";
@@ -18,12 +19,15 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-white">
+      {/* Header with Business Info */}
+      <Header />
+      
       {/* Navigation */}
       <nav className="bg-black text-white py-4 px-4 sticky top-0 z-50 shadow-lg">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="flex items-center space-x-3">
             <KZLogo size="sm" />
-            <span className="font-semibold text-lg">KZ Liquor Store</span>
+            <span className="font-semibold text-lg">Navigation</span>
           </div>
           
           {/* Mobile menu button */}

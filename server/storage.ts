@@ -129,17 +129,17 @@ export class MemStorage implements IStorage {
       { name: "Verdi Spumante", category: "wine", price: "$20.00", imageUrl: "https://images.unsplash.com/photo-1547595628-c61a29f496f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       
       // Beer
-      { name: "Faxe 10%", category: "beer", price: "$2.50", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Heineken", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Large Beer", category: "beer", price: "$4.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Malta", category: "beer", price: "$1.30", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Medium Beer", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Origin", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Savanna", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Small Beer", category: "beer", price: "$1.50", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Faxe 10%", category: "beer", price: "$2.50", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Heineken", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Large Beer", category: "beer", price: "$4.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Malta", category: "beer", price: "$1.30", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Medium Beer", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Origin", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Savanna", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Small Beer", category: "beer", price: "$1.50", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Stout", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Tsingtao", category: "beer", price: "$2.50", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Vody", category: "beer", price: "$1.75", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Tsingtao", category: "beer", price: "$2.50", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Vody", category: "beer", price: "$1.75", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Guinness Stout", category: "beer", price: "Variable", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       
       // Other categories
@@ -148,12 +148,12 @@ export class MemStorage implements IStorage {
       { name: "M/Beer Crate", category: "wholesale", price: "$30.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Malta Crate", category: "wholesale", price: "$21.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "S/Beer Crate", category: "wholesale", price: "$25.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Sack of Water", category: "wholesale", price: "$17.00", imageUrl: "https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Water", category: "beverages", price: "$0.50", imageUrl: "https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Sack of Water", category: "wholesale", price: "$17.00", imageUrl: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Water", category: "beverages", price: "$0.50", imageUrl: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Coke", category: "beverages", price: "$1.00", imageUrl: "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Sprite", category: "beverages", price: "$1.50", imageUrl: "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Kala and Fish or Chicken", category: "food", price: "$5.00", imageUrl: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Soup", category: "food", price: "$5.00", imageUrl: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Kala and Fish or Chicken", category: "food", price: "$5.00", imageUrl: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Soup", category: "food", price: "$5.00", imageUrl: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
     ];
 
     items.forEach(item => {
