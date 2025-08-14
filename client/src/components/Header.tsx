@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 
 export default function Header() {
   const handleCallNow = () => {
-    window.location.href = "tel:0881444450";
+    window.location.href = "tel:0887439473";
   };
 
   const handleWhatsApp = () => {
@@ -40,7 +40,7 @@ export default function Header() {
                 className="bg-luxury-gold hover:bg-accent-gold text-black font-semibold"
               >
                 <Phone className="mr-1 h-4 w-4" />
-                0881444450
+                0887439473
               </Button>
               <Button
                 onClick={handleWhatsApp}

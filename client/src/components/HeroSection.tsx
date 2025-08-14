@@ -4,7 +4,7 @@ import { Phone, MessageCircle, Menu as MenuIcon } from "lucide-react";
 
 export default function HeroSection() {
   const handleCallNow = () => {
-    window.location.href = "tel:0881444450";
+    window.location.href = "tel:0887439473";
   };
 
   const handleWhatsApp = () => {

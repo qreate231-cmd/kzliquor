@@ -5,7 +5,7 @@ import KZLogo from "./KZLogo";
 
 export default function ContactSection() {
   const handleCall = () => {
-    window.location.href = "tel:0881444450";
+    window.location.href = "tel:0887439473";
   };
 
   const handleWhatsApp = () => {
@@ -50,7 +50,7 @@ export default function ContactSection() {
                   className="flex items-center space-x-3 text-gray-300 hover:text-luxury-gold transition-colors"
                 >
                   <Phone className="h-5 w-5" />
-                  <span className="text-lg">0881444450</span>
+                  <span className="text-lg">0887439473</span>
                 </button>
                 <button 
                   onClick={handleWhatsApp}
