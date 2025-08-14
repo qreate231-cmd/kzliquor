@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { resolveAssetPath } from "@/lib/assetImports";
 
 interface ProductImageProps {
   src: string;
@@ -19,24 +20,8 @@ export default function ProductImage({ src, alt, className = "" }: ProductImageP
     setHasError(true);
   };
 
-  // Handle different image sources
-  const getImageSrc = (originalSrc: string) => {
-    // If it's already a complete URL, use it
-    if (originalSrc.startsWith('http') || originalSrc.startsWith('https')) {
-      return originalSrc;
-    }
-    
-    // If it starts with @assets, convert to proper import path
-    if (originalSrc.startsWith('@assets/')) {
-      const path = originalSrc.replace('@assets/', '/src/assets/');
-      // Add cache busting for recently updated images
-      return `${path}?v=${Date.now()}`;
-    }
-    
-    return originalSrc;
-  };
-
-  const imageSrc = getImageSrc(src);
+  // Resolve the image source
+  const imageSrc = resolveAssetPath(src);
 
   return (
     <div className={`relative overflow-hidden ${className}`}>

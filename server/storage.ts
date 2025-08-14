@@ -164,7 +164,14 @@ export class MemStorage implements IStorage {
 
     items.forEach(item => {
       const id = randomUUID();
-      const menuItem: MenuItem = { ...item, id, description: null };
+      const menuItem: MenuItem = { 
+        id,
+        name: item.name,
+        category: item.category,
+        price: item.price,
+        description: (item as any).description ?? null,
+        imageUrl: (item as any).imageUrl ?? null 
+      };
       this.menuItems.set(id, menuItem);
     });
   }
@@ -198,7 +205,12 @@ export class MemStorage implements IStorage {
 
   async createMenuItem(insertItem: InsertMenuItem): Promise<MenuItem> {
     const id = randomUUID();
-    const item: MenuItem = { ...insertItem, id };
+    const item: MenuItem = { 
+      ...insertItem, 
+      id,
+      description: insertItem.description ?? null,
+      imageUrl: insertItem.imageUrl ?? null
+    };
     this.menuItems.set(id, item);
     return item;
   }
