@@ -21,7 +21,7 @@ export default function ContactSection() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold mb-4">Visit Our Store</h2>
-          <p className="text-xl text-gray-300">1th Street Sinkor, Monrovia, Liberia</p>
+          <p className="text-xl text-gray-300">12th Street Sinkor, Monrovia, Liberia</p>
         </div>
         
         <div className="grid md:grid-cols-2 gap-12">
@@ -34,9 +34,7 @@ export default function ContactSection() {
                 Store Hours
               </h3>
               <div className="space-y-2 text-gray-300">
-                <p>Monday - Thursday: 11:00 AM - 1:00 AM</p>
-                <p>Friday - Saturday: 10:00 AM - 3:00 AM</p>
-                <p>Sunday: 12:00 PM - 3:00 AM</p>
+                <p>Monday - Sunday: 10:00 AM - 12:00 AM</p>
               </div>
             </div>
             
@@ -69,7 +67,7 @@ export default function ContactSection() {
               <h3 className="text-2xl font-semibold mb-4 text-luxury-gold">Follow Us</h3>
               <div className="flex space-x-6">
                 <button 
-                  onClick={() => handleSocialClick("https://instagram.com/kzliquorstore")}
+                  onClick={() => handleSocialClick("https://www.instagram.com/kzliquorstore?igsh=MWc3Ync2MWs1eTYybw==")}
                   className="text-gray-300 hover:text-luxury-gold transition-colors text-2xl"
                   aria-label="Instagram"
                 >
@@ -78,7 +76,7 @@ export default function ContactSection() {
                   </svg>
                 </button>
                 <button 
-                  onClick={() => handleSocialClick("https://facebook.com/KZ-Liquor-Store")}
+                  onClick={() => handleSocialClick("https://www.facebook.com/share/19WFKwiwTj/?mibextid=wwXIfr")}
                   className="text-gray-300 hover:text-luxury-gold transition-colors text-2xl"
                   aria-label="Facebook"
                 >

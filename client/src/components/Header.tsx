@@ -26,7 +26,7 @@ export default function Header() {
             <KZLogo size="md" />
             <div>
               <h1 className="text-xl md:text-2xl font-bold text-luxury-gold">KZ Liquor Store</h1>
-              <p className="text-sm text-gray-300">1th Street Sinkor, Monrovia, Liberia</p>
+              <p className="text-sm text-gray-300">12th Street Sinkor, Monrovia, Liberia</p>
             </div>
           </div>
 
@@ -55,14 +55,14 @@ export default function Header() {
             {/* Social Media */}
             <div className="flex items-center gap-3">
               <button
-                onClick={() => handleSocialClick("https://instagram.com/kz_liquor_imports")}
+                onClick={() => handleSocialClick("https://www.instagram.com/kzliquorstore?igsh=MWc3Ync2MWs1eTYybw==")}
                 className="text-luxury-gold hover:text-accent-gold transition-colors"
                 aria-label="Follow us on Instagram"
               >
                 <SiInstagram size={20} />
               </button>
               <button
-                onClick={() => handleSocialClick("https://facebook.com/kz.liquor.imports")}
+                onClick={() => handleSocialClick("https://www.facebook.com/share/19WFKwiwTj/?mibextid=wwXIfr")}
                 className="text-luxury-gold hover:text-accent-gold transition-colors"
                 aria-label="Follow us on Facebook"
               >

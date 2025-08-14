@@ -23,22 +23,22 @@ export class MemStorage implements IStorage {
   private initializeMenuItems() {
     const items: Omit<InsertMenuItem, 'description'>[] = [
       // Tequila
-      { name: "1800 1L", category: "tequila", price: "$65.00", imageUrl: "https://images.unsplash.com/photo-1615332579937-23bbaa81c3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Casamigos 1.75L", category: "tequila", price: "$200.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Jos Cuervo", category: "tequila", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1615332579937-23bbaa81c3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Olmeca", category: "tequila", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Patron", category: "tequila", price: "$105.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Patron 1.75L", category: "tequila", price: "$200.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "1800 1L", category: "tequila", price: "$65.00", imageUrl: "@assets/drinks/1800 1L.jpg" },
+      { name: "Casamigos 1.75L", category: "tequila", price: "$200.00", imageUrl: "@assets/drinks/CASAMIGOS 1.75L.jpg" },
+      { name: "Jos Cuervo", category: "tequila", price: "$40.00", imageUrl: "@assets/drinks/JOS CUERVO.jpeg" },
+      { name: "Olmeca", category: "tequila", price: "$40.00", imageUrl: "@assets/drinks/OLMECA.jpeg" },
+      { name: "Patron", category: "tequila", price: "$105.00", imageUrl: "@assets/drinks/PATRON.jpeg" },
+      { name: "Patron 1.75L", category: "tequila", price: "$200.00", imageUrl: "@assets/drinks/PATRON 1.75L.jpeg" },
       
       // Vodka
-      { name: "Absolute Vodka", category: "vodka", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Breezer", category: "vodka", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Ciroc", category: "vodka", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Grey Goose", category: "vodka", price: "$80.00", imageUrl: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Hams", category: "vodka", price: "$25.00", imageUrl: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "New Amsterdam", category: "vodka", price: "$30.00", imageUrl: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Skyy Vodka", category: "vodka", price: "$30.00", imageUrl: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Smirnoff 750ml", category: "vodka", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Absolute Vodka", category: "vodka", price: "$35.00", imageUrl: "@assets/drinks/ABSOLUTE VODKA.jpeg" },
+      { name: "Breezer", category: "vodka", price: "$2.00", imageUrl: "@assets/drinks/BREEZER.jpeg" },
+      { name: "Ciroc", category: "vodka", price: "$40.00", imageUrl: "@assets/drinks/CIROC.jpeg" },
+      { name: "Grey Goose", category: "vodka", price: "$80.00", imageUrl: "@assets/drinks/GREY GOOSE.jpeg" },
+      { name: "Hams", category: "vodka", price: "$25.00", imageUrl: "@assets/drinks/HAMS.jpeg" },
+      { name: "New Amsterdam", category: "vodka", price: "$30.00", imageUrl: "@assets/drinks/NEW AMSTERDAM.jpeg" },
+      { name: "Skyy Vodka", category: "vodka", price: "$30.00", imageUrl: "@assets/drinks/SKYY VODKA.jpeg" },
+      { name: "Smirnoff 750ml", category: "vodka", price: "$35.00", imageUrl: "@assets/drinks/SMIRNOFF 750ml.jpeg" },
       
       // Shots
       { name: "1800 Shot", category: "shots", price: "$8.00", imageUrl: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
@@ -69,35 +69,35 @@ export class MemStorage implements IStorage {
       { name: "St John Rum Shot", category: "shots", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       
       // Rum
-      { name: "Baileys", category: "rum", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Bacardi Gold", category: "rum", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Bacardi Superior", category: "rum", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Campari", category: "rum", price: "$50.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Captain Morgan", category: "rum", price: "$45.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Captain Morgan Dark Rum", category: "rum", price: "$50.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Fireball 750ml", category: "rum", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Fruit Punch", category: "rum", price: "$2.50", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Hennessy 1.75L", category: "rum", price: "$160.00", imageUrl: "https://images.unsplash.com/photo-1543007630-9710e4a00a20?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Jack Daniel's Honey", category: "rum", price: "$50.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Malibu", category: "rum", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1544441892-794166f1e3be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Baileys", category: "rum", price: "$35.00", imageUrl: "@assets/drinks/BAILEYS.jpeg" },
+      { name: "Bacardi Gold", category: "rum", price: "$35.00", imageUrl: "@assets/drinks/BACARDI GOLD.jpeg" },
+      { name: "Bacardi Superior", category: "rum", price: "$35.00", imageUrl: "@assets/drinks/BACARDI SUPERIOR.jpeg" },
+      { name: "Campari", category: "rum", price: "$50.00", imageUrl: "@assets/drinks/CAMPARI.jpeg" },
+      { name: "Captain Morgan", category: "rum", price: "$45.00", imageUrl: "@assets/drinks/CAPTAIN MORGAN.jpeg" },
+      { name: "Captain Morgan Dark Rum", category: "rum", price: "$50.00", imageUrl: "@assets/drinks/Captain Morgan dark rum.jpeg" },
+      { name: "Fireball 750ml", category: "rum", price: "$40.00", imageUrl: "@assets/drinks/FIREBALL 750ml.jpeg" },
+      { name: "Fruit Punch", category: "rum", price: "$2.50", imageUrl: "@assets/drinks/FRUIT PUNCH.jpeg" },
+      { name: "Hennessy 1.75L", category: "rum", price: "$160.00", imageUrl: "@assets/drinks/HENNESSY 1.75l.jpeg" },
+      { name: "Jack Daniel's Honey", category: "rum", price: "$50.00", imageUrl: "@assets/drinks/JACK DANIEL HONEY.jpeg" },
+      { name: "Malibu", category: "rum", price: "$35.00", imageUrl: "@assets/drinks/MALIBU.jpeg" },
       
       // Whiskey
-      { name: "Black Label", category: "whiskey", price: "$75.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Dewar's", category: "whiskey", price: "$50.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Double Black", category: "whiskey", price: "$85.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Fireball 750ml", category: "whiskey", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Jack Daniel's", category: "whiskey", price: "$45.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Jameson", category: "whiskey", price: "$50.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Jim Beam", category: "whiskey", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Red Label", category: "whiskey", price: "$55.00", imageUrl: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Black Label", category: "whiskey", price: "$75.00", imageUrl: "@assets/drinks/BLACK LABEL.jpeg" },
+      { name: "Dewar's", category: "whiskey", price: "$50.00", imageUrl: "@assets/drinks/DEWAR'S.jpeg" },
+      { name: "Double Black", category: "whiskey", price: "$85.00", imageUrl: "@assets/drinks/DOUBLE BLACK.jpeg" },
+      { name: "Fireball 750ml", category: "whiskey", price: "$40.00", imageUrl: "@assets/drinks/FIREBALL 750ml.jpeg" },
+      { name: "Jack Daniel's", category: "whiskey", price: "$45.00", imageUrl: "@assets/drinks/JACK DANIELS.jpeg" },
+      { name: "Jameson", category: "whiskey", price: "$50.00", imageUrl: "@assets/drinks/JAMESON.jpeg" },
+      { name: "Jim Beam", category: "whiskey", price: "$40.00", imageUrl: "@assets/drinks/JIM BEAM.jpeg" },
+      { name: "Red Label", category: "whiskey", price: "$55.00", imageUrl: "@assets/drinks/RED LABEL.jpeg" },
       
       // Gin
-      { name: "Best Gin", category: "gin", price: "$2.50", imageUrl: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Gordon's", category: "gin", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Best Gin", category: "gin", price: "$2.50", imageUrl: "@assets/drinks/BEST GIN.png" },
+      { name: "Gordon's", category: "gin", price: "$35.00", imageUrl: "@assets/drinks/GORDONs.jpeg" },
       
       // Cognac
-      { name: "Hennessy 750ml", category: "cognac", price: "$75.00", imageUrl: "https://images.unsplash.com/photo-1543007630-9710e4a00a20?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Remy Martin V.S.O.P", category: "cognac", price: "$110.00", imageUrl: "https://images.unsplash.com/photo-1543007630-9710e4a00a20?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Hennessy 750ml", category: "cognac", price: "$75.00", imageUrl: "@assets/drinks/HENNESSY 750ml.jpeg" },
+      { name: "Remy Martin V.S.O.P", category: "cognac", price: "$110.00", imageUrl: "@assets/drinks/REMY MARTIN V.S.O.P.jpeg" },
       
       // Champagne
       { name: "JP. Chenet Pinot Noir", category: "champagne", price: "$30.00", imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
@@ -129,18 +129,18 @@ export class MemStorage implements IStorage {
       { name: "Verdi Spumante", category: "wine", price: "$20.00", imageUrl: "https://images.unsplash.com/photo-1547595628-c61a29f496f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       
       // Beer
-      { name: "Faxe 10%", category: "beer", price: "$2.50", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Heineken", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Large Beer", category: "beer", price: "$4.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Faxe 10%", category: "beer", price: "$2.50", imageUrl: "@assets/drinks/FAXE 10%.jpeg" },
+      { name: "Heineken", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/HEINEKEN.jpeg" },
+      { name: "Large Beer", category: "beer", price: "$4.00", imageUrl: "@assets/drinks/LARGE BEER.jpeg" },
       { name: "Malta", category: "beer", price: "$1.30", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Medium Beer", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Origin", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Savanna", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Small Beer", category: "beer", price: "$1.50", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Stout", category: "beer", price: "$2.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Tsingtao", category: "beer", price: "$2.50", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Vody", category: "beer", price: "$1.75", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Guinness Stout", category: "beer", price: "Variable", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Medium Beer", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/MEDIUM BEER.jpeg" },
+      { name: "Origin", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/ORIGIN.jpeg" },
+      { name: "Savanna", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/SAVANNA.jpeg" },
+      { name: "Small Beer", category: "beer", price: "$1.50", imageUrl: "@assets/drinks/SMALL BEER.jpeg" },
+      { name: "Stout", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/Stout.jpeg" },
+      { name: "Tsingtao", category: "beer", price: "$2.50", imageUrl: "@assets/drinks/Tsingtao.jpeg" },
+      { name: "Vody", category: "beer", price: "$1.75", imageUrl: "@assets/drinks/VODY.jpeg" },
+      { name: "Guinness Stout", category: "beer", price: "Variable", imageUrl: "@assets/drinks/Guinness stout.jpeg" },
       
       // Other categories
       { name: "Crate of Stout", category: "wholesale", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
@@ -149,11 +149,17 @@ export class MemStorage implements IStorage {
       { name: "Malta Crate", category: "wholesale", price: "$21.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "S/Beer Crate", category: "wholesale", price: "$25.00", imageUrl: "https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Sack of Water", category: "wholesale", price: "$17.00", imageUrl: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Water", category: "beverages", price: "$0.50", imageUrl: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Coke", category: "beverages", price: "$1.00", imageUrl: "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Sprite", category: "beverages", price: "$1.50", imageUrl: "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Water", category: "beverages", price: "$0.50", imageUrl: "@assets/drinks/Water.jpeg" },
+      { name: "Coke", category: "beverages", price: "$1.00", imageUrl: "@assets/drinks/COKE.jpg" },
+      { name: "Sprite", category: "beverages", price: "$1.50", imageUrl: "@assets/drinks/SPRITE.jpg" },
       { name: "Kala and Fish or Chicken", category: "food", price: "$5.00", imageUrl: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Soup", category: "food", price: "$5.00", imageUrl: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      
+      // Energy Drinks
+      { name: "Jekonmo", category: "energy drinks", price: "$1.30", imageUrl: "@assets/drinks/Jekonmo.jpeg" },
+      { name: "RedBull", category: "energy drinks", price: "$1.55", imageUrl: "@assets/drinks/REDBULL.jpeg" },
+      { name: "Rox", category: "energy drinks", price: "$1.30", imageUrl: "@assets/drinks/Rox.jpeg" },
+      { name: "Buffalo", category: "energy drinks", price: "$1.30", imageUrl: "@assets/drinks/BUFFALO.jpeg" },
     ];
 
     items.forEach(item => {

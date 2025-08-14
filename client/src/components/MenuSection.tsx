@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { MessageCircle, Search } from "lucide-react";
 import type { MenuItem } from "@shared/schema";
+import ProductImage from "./ProductImage";
 
 const categories = [
   { id: "all", name: "All Items" },
@@ -20,6 +21,7 @@ const categories = [
   { id: "beer", name: "Beer" },
   { id: "wholesale", name: "Wholesale" },
   { id: "beverages", name: "Beverages" },
+  { id: "energy drinks", name: "Energy Drinks" },
   { id: "food", name: "Food" }
 ];
 
@@ -121,14 +123,11 @@ export default function MenuSection() {
               {categoryItems.map((item) => (
                 <Card key={item.id} className="bg-gray-50 shadow-md hover:shadow-lg transition-shadow overflow-hidden">
                   <div className="aspect-square relative bg-white">
-                    {item.imageUrl && (
-                      <img 
-                        src={item.imageUrl} 
-                        alt={item.name}
-                        className="w-full h-full object-cover"
-                        loading="lazy"
-                      />
-                    )}
+                    <ProductImage
+                      src={item.imageUrl || ""}
+                      alt={item.name}
+                      className="w-full h-full"
+                    />
                   </div>
                   <CardContent className="p-6">
                     <h4 className="font-semibold text-lg mb-2">{item.name}</h4>

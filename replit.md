@@ -5,10 +5,15 @@ This is a mobile-first e-commerce website for KZ Liquor Store, a premium liquor 
 The website features a sleek, professional design with black, white, and gold color scheme, emphasizing premium branding. Key functionality includes a dynamic menu system, direct WhatsApp ordering, social media integration, and responsive design optimized for mobile devices. The site prominently displays the official KZ Liquor Imports logo image.
 
 ## Recent Changes (January 2025)
-- Updated store hours: Monday-Thursday 11:00 AM - 1:00 AM, Friday-Saturday 10:00 AM - 3:00 AM, Sunday 12:00 PM - 3:00 AM
-- Integrated official KZ Liquor Imports logo image throughout the site
+- Updated store location to "12th Street Sinkor, Monrovia, Liberia" (corrected address)
+- Changed store hours to "Monday - Sunday: 10:00 AM - 12:00 AM" (simplified daily hours)
+- Updated social media links with new URLs:
+  - Instagram: https://www.instagram.com/kzliquorstore?igsh=MWc3Ync2MWs1eTYybw==
+  - Facebook: https://www.facebook.com/share/19WFKwiwTj/?mibextid=wwXIfr
+- Added new Energy Drinks category with 4 items: Jekonmo ($1.30), RedBull ($1.55), Rox ($1.30), Buffalo ($1.30)
+- Integrated actual product images for 50+ menu items replacing placeholder images
+- Created ProductImage component for better image loading and error handling
 - Updated copyright footer to "© 2025 Qreate Playhaven Group of Companies. All rights reserved."
-- Corrected store address to "1th Street Sinkor, Monrovia, Liberia"
 
 # User Preferences
 
