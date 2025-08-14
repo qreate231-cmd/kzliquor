@@ -100,11 +100,11 @@ export class MemStorage implements IStorage {
       { name: "Remy Martin V.S.O.P", category: "cognac", price: "$110.00", imageUrl: "@assets/drinks/REMY MARTIN V.S.O.P.jpeg" },
       
       // Champagne
-      { name: "JP. Chenet Pinot Noir", category: "champagne", price: "$30.00", imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "JP. Chenet XO", category: "champagne", price: "$30.00", imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Korbel Brut", category: "champagne", price: "$40.00", imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Tott's", category: "champagne", price: "$35.00", imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Verdi Spumante", category: "champagne", price: "$30.00", imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "JP. Chenet Pinot Noir", category: "champagne", price: "$30.00", imageUrl: "@assets/drinks/JP. CHENET PINOT NOIR.jpeg" },
+      { name: "JP. Chenet XO", category: "champagne", price: "$30.00", imageUrl: "@assets/drinks/JP. CHENET XO.jpeg" },
+      { name: "Korbel Brut", category: "champagne", price: "$40.00", imageUrl: "@assets/drinks/KORBEL BRUT.jpeg" },
+      { name: "Tott's", category: "champagne", price: "$35.00", imageUrl: "@assets/drinks/TOTT'S.jpeg" },
+      { name: "Verdi Spumante", category: "champagne", price: "$30.00", imageUrl: "@assets/drinks/VERDI SPUMANTE.jpeg" },
       
       // Wine
       { name: "Aromo Cabinet", category: "wine", price: "$10.00", imageUrl: "@assets/drinks/AROMO CABINET.jpeg" },
