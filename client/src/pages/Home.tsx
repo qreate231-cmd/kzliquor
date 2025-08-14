@@ -21,13 +21,12 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       {/* Header with Business Info */}
       <Header />
-      
       {/* Navigation */}
       <nav className="bg-black text-white py-4 px-4 sticky top-0 z-50 shadow-lg">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="flex items-center space-x-3">
             <KZLogo size="sm" />
-            <span className="font-semibold text-lg">Navigation</span>
+            <span className="font-semibold text-lg">KZ Liquor Store</span>
           </div>
           
           {/* Mobile menu button */}
@@ -87,10 +86,8 @@ export default function Home() {
           </div>
         )}
       </nav>
-
       {/* Hero Section */}
       <HeroSection />
-
       {/* Introduction Section */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 text-center">
@@ -134,13 +131,10 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Menu Section */}
       <MenuSection />
-
       {/* Contact Section */}
       <ContactSection />
-
       {/* Footer */}
       <footer className="bg-dark-gray text-white py-8">
         <div className="max-w-7xl mx-auto px-4 text-center">
