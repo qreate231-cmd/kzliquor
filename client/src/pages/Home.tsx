@@ -146,7 +146,7 @@ export default function Home() {
           
           <div className="border-t border-gray-600 pt-6">
             <p className="text-gray-400">&copy; 2025 Qreate Playhaven Group of Companies. All rights reserved.</p>
-            <p className="text-gray-400 text-sm mt-2">1th Street Sinkor, Monrovia, Liberia</p>
+            <p className="text-gray-400 text-sm mt-2">1st Street Sinkor, Monrovia, Liberia</p>
           </div>
         </div>
       </footer>
