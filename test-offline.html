@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Offline Test - KZ Liquor Store</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-result { padding: 10px; margin: 5px 0; border-radius: 5px; }
+        .pass { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .fail { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .pending { background-color: #fff3cd; color: #856404; border: 1px solid #ffeaa7; }
+    </style>
+</head>
+<body>
+    <h1>KZ Liquor Store - Offline Functionality Test</h1>
+    <div id="results"></div>
+    
+    <script>
+        const results = document.getElementById('results');
+        
+        function addResult(test, status, message) {
+            const div = document.createElement('div');
+            div.className = `test-result ${status}`;
+            div.innerHTML = `<strong>${test}:</strong> ${message}`;
+            results.appendChild(div);
+        }
+        
+        // Test 1: Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            addResult('Service Worker Support', 'pass', 'Browser supports service workers');
+            
+            navigator.serviceWorker.register('/sw.js')
+                .then(registration => {
+                    addResult('Service Worker Registration', 'pass', 'Service worker registered successfully');
+                    
+                    // Test 2: Cache API
+                    if ('caches' in window) {
+                        addResult('Cache API Support', 'pass', 'Browser supports Cache API');
+                        
+                        // Test 3: Check if cache exists
+                        caches.has('kz-liquor-v1').then(hasCache => {
+                            if (hasCache) {
+                                addResult('Cache Existence', 'pass', 'Cache "kz-liquor-v1" exists');
+                                
+                                // Test 4: Check cached items
+                                caches.open('kz-liquor-v1').then(cache => {
+                                    cache.keys().then(requests => {
+                                        addResult('Cached Items', 'pass', `Found ${requests.length} cached items`);
+                                        requests.forEach(request => {
+                                            const div = document.createElement('div');
+                                            div.innerHTML = `&nbsp;&nbsp;• ${request.url}`;
+                                            results.appendChild(div);
+                                        });
+                                    });
+                                });
+                            } else {
+                                addResult('Cache Existence', 'pending', 'Cache not yet created (will be created on first load)');
+                            }
+                        });
+                        
+                        // Test 5: Try to cache menu data
+                        fetch('/api/menu')
+                            .then(response => {
+                                if (response.ok) {
+                                    addResult('API Access', 'pass', 'Menu API is accessible');
+                                    return response.json();
+                                } else {
+                                    throw new Error('API request failed');
+                                }
+                            })
+                            .then(data => {
+                                addResult('Menu Data', 'pass', `Retrieved ${data.length} menu items`);
+                                
+                                // Cache the data
+                                caches.open('kz-liquor-v1').then(cache => {
+                                    cache.put('/api/menu', new Response(JSON.stringify(data), {
+                                        headers: { 'Content-Type': 'application/json' }
+                                    }));
+                                    addResult('Menu Caching', 'pass', 'Menu data manually cached');
+                                });
+                            })
+                            .catch(error => {
+                                addResult('API Access', 'fail', `Failed to fetch menu: ${error.message}`);
+                            });
+                    } else {
+                        addResult('Cache API Support', 'fail', 'Browser does not support Cache API');
+                    }
+                })
+                .catch(error => {
+                    addResult('Service Worker Registration', 'fail', `Registration failed: ${error.message}`);
+                });
+        } else {
+            addResult('Service Worker Support', 'fail', 'Browser does not support service workers');
+        }
+        
+        // Test 6: PWA Manifest
+        fetch('/manifest.json')
+            .then(response => {
+                if (response.ok) {
+                    addResult('PWA Manifest', 'pass', 'Manifest file is accessible');
+                    return response.json();
+                } else {
+                    throw new Error('Manifest not found');
+                }
+            })
+            .then(manifest => {
+                addResult('PWA Configuration', 'pass', `App name: "${manifest.name}", Display: ${manifest.display}`);
+            })
+            .catch(error => {
+                addResult('PWA Manifest', 'fail', `Manifest error: ${error.message}`);
+            });
+        
+        // Test 7: Online/Offline Detection
+        function updateOnlineStatus() {
+            const status = navigator.onLine ? 'online' : 'offline';
+            const statusClass = navigator.onLine ? 'pass' : 'pending';
+            addResult('Connection Status', statusClass, `Currently ${status}`);
+        }
+        
+        updateOnlineStatus();
+        window.addEventListener('online', updateOnlineStatus);
+        window.addEventListener('offline', updateOnlineStatus);
+        
+        // Test 8: Asset Access
+        const testAssets = ['/assets/drinks/COKE.jpg', '/assets/drinks/SPRITE.jpg'];
+        testAssets.forEach(asset => {
+            fetch(asset)
+                .then(response => {
+                    if (response.ok) {
+                        addResult('Asset Access', 'pass', `${asset} is accessible`);
+                    } else {
+                        addResult('Asset Access', 'fail', `${asset} returned ${response.status}`);
+                    }
+                })
+                .catch(error => {
+                    addResult('Asset Access', 'fail', `${asset} failed: ${error.message}`);
+                });
+        });
+        
+        // Instructions
+        setTimeout(() => {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <h2>How to Test Offline Mode:</h2>
+                <ol>
+                    <li>Wait for all tests above to complete</li>
+                    <li>Open Chrome DevTools (F12)</li>
+                    <li>Go to Network tab</li>
+                    <li>Check "Offline" checkbox</li>
+                    <li>Refresh this page or visit the main site</li>
+                    <li>The cached content should load even without internet</li>
+                </ol>
+            `;
+            results.appendChild(div);
+        }, 3000);
+    </script>
+</body>
+</html>
