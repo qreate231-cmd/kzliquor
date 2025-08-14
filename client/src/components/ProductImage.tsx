@@ -29,7 +29,8 @@ export default function ProductImage({ src, alt, className = "" }: ProductImageP
     // If it starts with @assets, convert to proper import path
     if (originalSrc.startsWith('@assets/')) {
       const path = originalSrc.replace('@assets/', '/src/assets/');
-      return path;
+      // Add cache busting for recently updated images
+      return `${path}?v=${Date.now()}`;
     }
     
     return originalSrc;
