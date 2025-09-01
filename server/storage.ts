@@ -132,7 +132,7 @@ export class MemStorage implements IStorage {
       { name: "Faxe 10%", category: "beer", price: "$2.50", imageUrl: "@assets/drinks/FAXE 10%.jpeg" },
       { name: "Heineken", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/HEINEKEN.jpeg" },
       { name: "Large Beer", category: "beer", price: "$4.00", imageUrl: "@assets/drinks/LARGE BEER.jpeg" },
-      { name: "Malta", category: "beer", price: "$1.30", imageUrl: "/assets/drinks/MALTA.jpg" },
+      { name: "Malta", category: "beer", price: "$1.30", imageUrl: "@assets/drinks/MALTA.jpg" },
       { name: "Medium Beer", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/MEDIUM BEER.jpeg" },
       { name: "Origin", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/ORIGIN.jpeg" },
       { name: "Savanna", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/SAVANNA.jpeg" },
